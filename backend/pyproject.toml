@@ -1,0 +1,9 @@
+[project]
+name = "fastapi-react-capstone-backend"
+version = "1.0.0"
+description = "FastAPI backend for the FastAPI + React capstone"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.32",
+]
