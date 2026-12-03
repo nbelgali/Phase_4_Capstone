@@ -1,5 +1,6 @@
 .env
 .venv/
+fastapi_mysqlAlchemy/*.db
 __pycache__/
 *.py[cod]
 *.pyc
